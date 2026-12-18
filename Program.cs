@@ -142,7 +142,7 @@ Console.WriteLine();
 while (true)
 {
     Console.Write("Podaj numer przedmiotu do usunięcia: ");
-    var input = Console.ReadLine();
+    var input = "1";
 
     if (int.TryParse(input, out int itemForRemoval) && itemForRemoval > 0 && itemForRemoval <= przedmioty.Count)
     {
