@@ -11,7 +11,7 @@ on:
 
 env:
   DOTNET_VERSION: 10.0.x
-  PROJECT_PATH: ./Hello/GithubActions.csproj
+  PROJECT_PATH: ./GithubActions.csproj
 
 jobs:
   build:
